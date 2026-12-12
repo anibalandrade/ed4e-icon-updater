@@ -66,7 +66,7 @@ ed4e-icon-updater/
 2. Click **Install Module**.
 3. Paste the `module.json` manifest URL into the **Manifest URL** field:
    ```text
-   [https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/module.json](https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/module.json)
+   https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/module.json
    ```
 4. Click **Install**.
 
