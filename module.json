@@ -1,0 +1,34 @@
+{
+  "id": "ed4e-icon-updater", 
+  "title": "ED4e Icon Updater",
+  "description": "Automatically replaces generic default icons across Earthdawn 4th Edition official compendiums, sample characters, creatures, and world actors with thematic WebP artwork.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Aníbal Andrade"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "ed4e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/anibalandrade/ed4e-icon-updater",
+  "manifest": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/module.json",
+  "download": "https://github.com/anibalandrade/ed4e-icon-updater/releases/latest/download/module.zip",
+  "readme": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/README.md",
+  "license": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/LICENSE"
+}
