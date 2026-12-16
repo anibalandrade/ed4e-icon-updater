@@ -153,7 +153,7 @@ async function applyCustomArt({ force = false } = {}) {
 
 Hooks.once("init", () => {
   game.settings.register(ADDON_ID, "appliedVersion", {
-    name: "Versão Aplicada",
+    name: "Applied Version",
     scope: "world",
     config: false,
     type: String,
@@ -174,6 +174,11 @@ Hooks.once("ready", async () => {
     };
   }
 
-  // Waits 3 seconds to avoid lock contention if the base module is running on startup
-  setTimeout(() => applyCustomArt({ force: false }), 3000);
+  // Waits for the base module to finish if it's running on startup
+  setTimeout(async () => {
+    while (game.modules.get(BASE_MODULE_ID)?.api?.isRunning?.()) {
+      await new Promise(resolve => setTimeout(resolve, 250));
+    }
+    await applyCustomArt({ force: false });
+  }, 1500);
 });

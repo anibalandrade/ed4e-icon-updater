@@ -2704,6 +2704,19 @@ const ACTOR_COMPENDIUM_KEYS = [
   "earthdawn-companion.companion-creatures-en"
 ];
 
+async function setPackLocked(pack, locked) {
+  if (!pack || pack.locked === locked) return;
+  await pack.configure({ locked });
+
+  for (let attempt = 0; attempt < 20; attempt++) {
+    if (pack.locked === locked) return;
+    await new Promise(resolve => setTimeout(resolve, 50));
+    if (attempt === 9 && pack.locked !== locked) {
+      await pack.configure({ locked });
+    }
+  }
+}
+
 // ============================================================================
 // MAIN UPDATE FUNCTION
 // ============================================================================
@@ -2743,6 +2756,14 @@ async function runIconUpdater({ force = false } = {}) {
   let totalWorldActorsUpdated = 0;
   let totalWorldActorItemsUpdated = 0;
 
+  const packsToRelock = new Set();
+  const unlockPack = async (pack) => {
+    if (pack && pack.locked) {
+      await setPackLocked(pack, false);
+      packsToRelock.add(pack);
+    }
+  };
+
   try {
     // ------------------------------------------------------------------------
     // STEP 1: Player's Guide Talents based on Active Effects
@@ -2751,8 +2772,7 @@ async function runIconUpdater({ force = false } = {}) {
     const talentsPack = game.packs.get(talentsPackKey);
 
     if (talentsPack) {
-      const wasLocked = talentsPack.locked;
-      if (wasLocked) await talentsPack.configure({ locked: false });
+      await unlockPack(talentsPack);
 
       const items = await talentsPack.getDocuments();
       const effectUpdates = [];
@@ -2772,8 +2792,6 @@ async function runIconUpdater({ force = false } = {}) {
         totalBaseItemsUpdated += effectUpdates.length;
         console.log(`[ED4e Icon Updater] ${effectUpdates.length} talents updated via Effects.`);
       }
-
-      if (wasLocked) await talentsPack.configure({ locked: true });
     }
 
     // ------------------------------------------------------------------------
@@ -2786,8 +2804,7 @@ async function runIconUpdater({ force = false } = {}) {
       const mappingKeys = Object.keys(data.mapping);
       if (mappingKeys.length === 0) continue;
 
-      const wasLocked = pack.locked;
-      if (wasLocked) await pack.configure({ locked: false });
+      await unlockPack(pack);
 
       const items = await pack.getDocuments();
       const updates = [];
@@ -2813,8 +2830,6 @@ async function runIconUpdater({ force = false } = {}) {
         totalBaseItemsUpdated += updates.length;
         console.log(`[ED4e Icon Updater] ${updates.length} items updated in "${data.packKey}".`);
       }
-
-      if (wasLocked) await pack.configure({ locked: true });
     }
 
     // ------------------------------------------------------------------------
@@ -2857,8 +2872,7 @@ async function runIconUpdater({ force = false } = {}) {
       const targetPack = game.packs.get(targetPackKey);
       if (!targetPack) continue;
 
-      const wasLocked = targetPack.locked;
-      if (wasLocked) await targetPack.configure({ locked: false });
+      await unlockPack(targetPack);
 
       const actors = await targetPack.getDocuments();
       for (const actor of actors) {
@@ -2868,8 +2882,6 @@ async function runIconUpdater({ force = false } = {}) {
           totalCompendiumActorItemsUpdated += updatedCount;
         }
       }
-
-      if (wasLocked) await targetPack.configure({ locked: true });
     }
 
     // ------------------------------------------------------------------------
@@ -2899,6 +2911,9 @@ async function runIconUpdater({ force = false } = {}) {
     console.error("[ED4e Icon Updater] Error during update:", err);
     ui.notifications.error("[ED4e Icon Updater] An error occurred during the update. Please check the console (F12).");
   } finally {
+    for (const pack of packsToRelock) {
+      await setPackLocked(pack, true);
+    }
     isExecuting = false;
   }
 }
@@ -3077,7 +3092,10 @@ Hooks.once("init", () => {
   // Expose public API if you want to call it via macro: game.modules.get("ed4e-icon-updater").api.run({ force: true })
   const moduleData = game.modules.get(MODULE_ID);
   if (moduleData) {
-    moduleData.api = { run: runIconUpdater };
+    moduleData.api = {
+      run: runIconUpdater,
+      isRunning: () => isExecuting
+    };
   }
 });
 

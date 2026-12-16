@@ -2,7 +2,7 @@
   "id": "ed4e-icon-updater-custom-art",
   "title": "ED4e Icon Updater - Custom AI Art",
   "description": "Complementary add-on for ED4e Icon Updater that applies custom WebP artwork for Earthdawn 4e armors, shields, and namegivers.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
