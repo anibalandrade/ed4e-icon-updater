@@ -1,0 +1,40 @@
+{
+  "id": "ed4e-icon-updater-custom-art",
+  "title": "ED4e Icon Updater - Custom AI Art",
+  "description": "Complementary add-on for ED4e Icon Updater that applies custom WebP artwork for Earthdawn 4e armors, shields, and namegivers.",
+  "version": "1.0.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Aníbal Andrade"
+    }
+  ],
+  "esmodules": [
+    "scripts/custom-art.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "ed4e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.0"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "ed4e-icon-updater",
+        "type": "module"
+      }
+    ]
+  },
+  "url": "https://github.com/anibalandrade/ed4e-icon-updater",
+  "manifest": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/custom-art-addon/module.json",
+  "download": "https://github.com/anibalandrade/ed4e-icon-updater/releases/latest/download/custom-art-addon.zip",
+  "readme": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/README.md",
+  "license": "https://raw.githubusercontent.com/anibalandrade/ed4e-icon-updater/main/LICENSE"
+}

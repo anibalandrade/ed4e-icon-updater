@@ -34,3 +34,9 @@ THIRD-PARTY ASSETS & TRADEMARKS
    Earthdawn is a registered trademark of FASA Corporation / FASA Games, Inc.
    This module is an unofficial community utility and is not affiliated with or
    endorsed by FASA Games, Inc.
+
+3. Custom Inventory Icons (AI-Generated / CC0 1.0)
+   Custom icon assets located under `assets/inventory/` were generated using AI
+   tools (Google Gemini) and converted to WebP format. To the extent permitted
+   by law, these image files are dedicated to the public domain under CC0 1.0
+   Universal: https://creativecommons.org/publicdomain/zero/1.0/

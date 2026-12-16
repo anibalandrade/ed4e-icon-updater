@@ -236,22 +236,22 @@ const COMPENDIUMS_DATA = [
         "wine, fine (bottle)": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
         "writing ink (per vial)": "icons/consumables/potions/vial-cork-empty.webp",
         "writing kit": "icons/tools/scribal/ink-quill-pink.webp",
-        "blood pebble": "modules/ed4e-icon-updater/assets/inventory/Blood_Pebbles.webp",
+        "blood pebble": "icons/skills/wounds/blood-cells-vessel-red-orange.webp",
         "chain mail": "icons/equipment/chest/breastplate-scale-grey.webp",
-        "crystal plate": "modules/ed4e-icon-updater/assets/inventory/Crystal_Plate.webp",
-        "crystal ringlet": "modules/ed4e-icon-updater/assets/inventory/Crystal_Ringlet.webp",
+        "crystal plate": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
+        "crystal ringlet": "icons/magic/water/projectile-water-rings.webp",
         "espagra cloak": "icons/equipment/back/cloak-collared-feathers-green.webp",
-        "fernweave": "modules/ed4e-icon-updater/assets/inventory/Fernweave.webp",
+        "fernweave": "icons/magic/nature/root-vine-fire-entangled-hand.webp",
         "hardened leather": "icons/equipment/chest/breastplate-rivited-red.webp",
         "hide armor": "icons/equipment/chest/breastplate-banded-leather-brown.webp",
         "leather": "icons/equipment/chest/breastplate-layered-leather-brown.webp",
-        "living crystal": "modules/ed4e-icon-updater/assets/inventory/Living_Crystal2.webp",
-        "obsidiman skin": "modules/ed4e-icon-updater/assets/inventory/Obsidiman_Skin.webp",
+        "living crystal": "icons/magic/water/barrier-ice-crystal-wall-green.webp",
+        "obsidiman skin": "icons/magic/defensive/armor-stone-skin.webp",
         "padded cloth": "icons/equipment/chest/breastplate-quilted-brown.webp",
         "padded leather": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp",
         "plate armor": "icons/equipment/chest/breastplate-gorget-steel.webp",
-        "ring mail": "modules/ed4e-icon-updater/assets/inventory/Ring_Mail.webp",
-        "wyvern skin": "modules/ed4e-icon-updater/assets/inventory/Wyvern_Skin.webp",
+        "ring mail": "icons/commodities/metal/mail-chain-steel.webp",
+        "wyvern skin": "icons/commodities/metal/mail-scale-steel.webp",
         "absorb blow": "icons/commodities/treasure/token-engraved-blue.webp",
         "astral-sensitive eye": "icons/commodities/biological/eye-purple.webp",
         "bone charm": "icons/commodities/bones/bone-simple-white.webp",
@@ -405,16 +405,16 @@ const COMPENDIUMS_DATA = [
         "windling bow": "icons/weapons/bows/shortbow-recurve-red.webp",
         "body shield": "icons/equipment/shield/pavise-wooden-seahorse-blue-white.webp",
         "buckler": "icons/equipment/shield/buckler-wooden-boss.webp",
-        "crystal buckler": "modules/ed4e-icon-updater/assets/inventory/Crystal_Buckler.webp",
-        "crystal raider": "modules/ed4e-icon-updater/assets/inventory/Crystal_Raider.webp",
-        "ferndask": "modules/ed4e-icon-updater/assets/inventory/Ferndask.webp",
+        "crystal buckler": "icons/equipment/shield/buckler-wooden-boss-lightning.webp",
+        "crystal raider": "icons/equipment/shield/heater-crystal-blue.webp",
+        "ferndask": "icons/magic/nature/barrier-shield-wood-vines.webp",
         "footman's shield": "icons/equipment/shield/oval-wooden-boss-bronze.webp",
-        "rider's": "modules/ed4e-icon-updater/assets/inventory/Riders.webp",
+        "rider's": "icons/equipment/shield/heater-wooden-antlers-blue.webp",
         "bola": "icons/weapons/thrown/bolas-stone.webp",
         "dagger (throwing)": "icons/weapons/thrown/dagger-simple.webp",
         "dart": "icons/weapons/thrown/dart-feathered.webp",
         "flight dagger": "icons/weapons/thrown/dagger-ringed-steel.webp",
-        "hawk hatchet": "modules/ed4e-icon-updater/assets/inventory/Hawk_Hatchet.webp",
+        "hawk hatchet": "icons/weapons/thrown/shuriken-triple-purple.webp",
         "knife (throwing)": "icons/weapons/thrown/dagger-ringed-hollow.webp",
         "net": "icons/tools/fishing/net-tan.webp",
         "spear (throwing)": "icons/weapons/polearms/pike-flared-brown.webp",
@@ -423,19 +423,6 @@ const COMPENDIUMS_DATA = [
         "trispear": "icons/weapons/polearms/trident-silver-red.webp",
         "windling net": "icons/tools/fishing/net-simple-tan.webp",
         "windling spear (throwing)": "icons/weapons/polearms/glaive-simple.webp"
-    }
-  },
-  {
-    packKey: "earthdawn-pg-compendium.playersguide-namegiver-en",
-    mapping: {
-        "dwarf": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/dwarf.webp",
-        "elf": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/elf.webp",
-        "human": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/human.webp",
-        "obsidiman": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/obsidiman.webp",
-        "ork": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/ork.webp",
-        "t'skrang": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/tskrang.webp",
-        "troll": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/troll.webp",
-        "windling": "modules/ed4e-icon-updater/assets/game-icons.net/namegivers/windling.webp"
     }
   },
   {
@@ -1196,7 +1183,7 @@ const COMPENDIUMS_DATA = [
         "thorn bow": "icons/weapons/bows/longbow-gold-pink.webp",
         "thorn man spear": "icons/weapons/polearms/spear-flared-green.webp",
         "thread axe": "icons/weapons/axes/axe-battle-engraved-purple.webp",
-        "thread crystal ringlet": "modules/ed4e-icon-updater/assets/inventory/Crystal_Ringlet.webp",
+        "thread crystal ringlet": "icons/magic/water/projectile-water-rings.webp",
         "thread sword": "icons/weapons/swords/greatsword-crossguard-blue.webp",
         "thread wand": "icons/weapons/wands/wand-carved-fire.webp",
         "thread warbow": "icons/weapons/bows/longbow-recurve-leather-red.webp",
@@ -1251,12 +1238,12 @@ const COMPENDIUMS_DATA = [
         "chain mail (large)": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
         "chain mail (medium)": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
         "chain mail (small)": "icons/equipment/chest/breastplate-banded-steel-grey.webp",
-        "crystal plate (large)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Plate.webp",
-        "crystal plate (medium)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Plate.webp",
-        "crystal plate (small)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Plate.webp",
-        "crystal ringlet (large)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Ringlet.webp",
-        "crystal ringlet (medium)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Ringlet.webp",
-        "crystal ringlet (small)": "modules/ed4e-icon-updater/assets/inventory/Crystal_Ringlet.webp",
+        "crystal plate (large)": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
+        "crystal plate (medium)": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
+        "crystal plate (small)": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
+        "crystal ringlet (large)": "icons/magic/water/projectile-water-rings.webp",
+        "crystal ringlet (medium)": "icons/magic/water/projectile-water-rings.webp",
+        "crystal ringlet (small)": "icons/magic/water/projectile-water-rings.webp",
         "crystalweave (large)": "icons/equipment/chest/robe-layered-teal.webp",
         "crystalweave (medium)": "icons/equipment/chest/robe-layered-teal.webp",
         "crystalweave (small)": "icons/equipment/chest/robe-layered-teal.webp",
@@ -1264,9 +1251,9 @@ const COMPENDIUMS_DATA = [
         "espagra cloak (large)": "icons/equipment/back/cloak-collared-feathers-green.webp",
         "espagra cloak (medium)": "icons/equipment/back/cloak-collared-feathers-green.webp",
         "espagra cloak (small)": "icons/equipment/back/cloak-collared-feathers-green.webp",
-        "fernweave (large)": "modules/ed4e-icon-updater/assets/inventory/Fernweave.webp",
-        "fernweave (medium)": "modules/ed4e-icon-updater/assets/inventory/Fernweave.webp",
-        "fernweave (small)": "modules/ed4e-icon-updater/assets/inventory/Fernweave.webp",
+        "fernweave (large)": "icons/magic/nature/root-vine-fire-entangled-hand.webp",
+        "fernweave (medium)": "icons/magic/nature/root-vine-fire-entangled-hand.webp",
+        "fernweave (small)": "icons/magic/nature/root-vine-fire-entangled-hand.webp",
         "hardened leather (large)": "icons/equipment/chest/breastplate-rivited-red.webp",
         "hardened leather (medium)": "icons/equipment/chest/breastplate-rivited-red.webp",
         "hardened leather (small)": "icons/equipment/chest/breastplate-rivited-red.webp",
@@ -1287,9 +1274,9 @@ const COMPENDIUMS_DATA = [
         "plate armor (medium)": "icons/equipment/chest/breastplate-gorget-steel.webp",
         "plate armor (small)": "icons/equipment/chest/breastplate-gorget-steel.webp",
         "raid spear": "icons/weapons/polearms/spear-hooked-red.webp",
-        "ring mail (large)": "modules/ed4e-icon-updater/assets/inventory/Ring_Mail.webp",
-        "ring mail (medium)": "modules/ed4e-icon-updater/assets/inventory/Ring_Mail.webp",
-        "ring mail (small)": "modules/ed4e-icon-updater/assets/inventory/Ring_Mail.webp",
+        "ring mail (large)": "icons/commodities/metal/mail-chain-steel.webp",
+        "ring mail (medium)": "icons/commodities/metal/mail-chain-steel.webp",
+        "ring mail (small)": "icons/commodities/metal/mail-chain-steel.webp",
         "skora mail": "icons/equipment/chest/breastplate-layered-steel-green.webp",
         "stone disk (large)": "icons/weapons/thrown/throwing-stone.webp",
         "stone disk (medium)": "icons/weapons/thrown/throwing-stone.webp",
@@ -1302,7 +1289,7 @@ const COMPENDIUMS_DATA = [
         "stone net": "icons/tools/fishing/net-tan.webp",
         "stone shield": "icons/equipment/shield/heater-stone-orange.webp",
         "tail dancer blade": "icons/weapons/swords/scimitar-broad.webp",
-        "thread crystal plate": "modules/ed4e-icon-updater/assets/inventory/Crystal_Plate.webp",
+        "thread crystal plate": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
         "thread gauntlet": "icons/equipment/hand/gauntlet-thick-armored-gold.webp",
         "thread hide armor": "icons/equipment/chest/vest-reinforced-leather.webp",
         "thread ring": "icons/equipment/finger/ring-faceted-gold-purple.webp",
@@ -1333,9 +1320,9 @@ const COMPENDIUMS_DATA = [
         "wood tile (medium)": "icons/commodities/wood/lumber-square-beam.webp",
         "wood tile (small)": "icons/commodities/wood/lumber-square-beam.webp",
         "wood tile": "icons/commodities/wood/lumber-square-beam.webp",
-        "wyvern skin (large)": "modules/ed4e-icon-updater/assets/inventory/Wyvern_Skin.webp",
-        "wyvern skin (medium)": "modules/ed4e-icon-updater/assets/inventory/Wyvern_Skin.webp",
-        "wyvern skin (small)": "modules/ed4e-icon-updater/assets/inventory/Wyvern_Skin.webp"
+        "wyvern skin (large)": "icons/commodities/metal/mail-scale-steel.webp",
+        "wyvern skin (medium)": "icons/commodities/metal/mail-scale-steel.webp",
+        "wyvern skin (small)": "icons/commodities/metal/mail-scale-steel.webp"
     }
   },
   {
@@ -2733,14 +2720,14 @@ async function runIconUpdater({ force = false } = {}) {
   const moduleVersion = game.modules.get(MODULE_ID)?.version || "1.0.0";
   const currentState = game.settings.get(MODULE_ID, "syncState") || { version: "", syncedPacks: [] };
 
-  // Identifies all target compendiums actually installed in this instance
+  // 3. Identifies all target compendiums actually installed in this instance
   const allTargetPackKeys = [
     ...COMPENDIUMS_DATA.map(d => d.packKey),
     ...ACTOR_COMPENDIUM_KEYS
   ];
   const installedPackKeys = allTargetPackKeys.filter(key => game.packs.has(key));
 
-  // 3. Guarantee against duplication between sessions (only runs if there is a new version, new package or force=true)
+  // 4. Guarantee against duplication between sessions (only runs if there is a new version, new package or force=true)
   const allInstalledAlreadySynced = installedPackKeys.every(key => currentState.syncedPacks.includes(key));
   if (!force && currentState.version === moduleVersion && allInstalledAlreadySynced) {
     console.log(`[ED4e Icon Updater] Compendiums already synchronized in v${moduleVersion}. Ignoring duplicate execution.`);
@@ -2942,6 +2929,100 @@ class ForceIconSyncMenu {
 }
 
 // ============================================================================
+// AUTOMATIC REVERSION IF THE CUSTOM ART ADD-ON IS REMOVED/DISABLED
+// ============================================================================
+async function revertCustomArtIfNeeded() {
+  if (!game.user.isGM) return;
+
+  // If the custom art add-on is still active, do nothing
+  if (game.modules.get("ed4e-icon-updater-custom-art")?.active) return;
+
+  const CUSTOM_ART_PREFIX = "modules/ed4e-icon-updater-custom-art/";
+  const defaultIcon = Item.implementation?.DEFAULT_ICON || "icons/svg/item-bag.svg";
+
+  // Ensure the Namegivers compendium is checked even if it has been removed from COMPENDIUMS_DATA
+  const itemPackKeys = Array.from(new Set([
+    "earthdawn-pg-compendium.playersguide-namegiver-en",
+    ...COMPENDIUMS_DATA.map(d => d.packKey)
+  ]));
+
+  // Quick verification via index to avoid running unnecessarily if there's nothing to revert
+  let hasLeftoverCustomArt = game.actors.contents.some(actor =>
+    actor.items.some(item => item.img?.startsWith(CUSTOM_ART_PREFIX))
+  );
+
+  if (!hasLeftoverCustomArt) {
+    for (const packKey of itemPackKeys) {
+      const pack = game.packs.get(packKey);
+      if (!pack) continue;
+      const index = await pack.getIndex({ fields: ["img"] });
+      if (index.some(entry => entry.img?.startsWith(CUSTOM_ART_PREFIX))) {
+        hasLeftoverCustomArt = true;
+        break;
+      }
+    }
+  }
+
+  if (!hasLeftoverCustomArt) return;
+
+  ui.notifications.info("[ED4e Icon Updater] Add-on Custom Art removed. Reverting icons to the default...");
+
+  // 1. Resets Namegivers and custom items in the item compendiums
+  for (const packKey of itemPackKeys) {
+    const pack = game.packs.get(packKey);
+    if (!pack) continue;
+
+    const wasLocked = pack.locked;
+    if (wasLocked) await pack.configure({ locked: false });
+
+    const docs = await pack.getDocuments();
+    const updates = docs
+      .filter(item => item.img?.startsWith(CUSTOM_ART_PREFIX))
+      .map(item => ({ _id: item.id, img: defaultIcon }));
+
+    if (updates.length > 0) {
+      await Item.updateDocuments(updates, { pack: packKey });
+    }
+
+    if (wasLocked) await pack.configure({ locked: true });
+  }
+
+  // 2. Resets items/Namegivers embedded within actor compendiums
+  const resetActorEmbedded = async (actor) => {
+    const updates = actor.items
+      .filter(item => item.img?.startsWith(CUSTOM_ART_PREFIX))
+      .map(item => ({ _id: item.id, img: defaultIcon }));
+
+    if (updates.length > 0) {
+      await actor.updateEmbeddedDocuments("Item", updates);
+    }
+  };
+
+  for (const packKey of ACTOR_COMPENDIUM_KEYS) {
+    const pack = game.packs.get(packKey);
+    if (!pack) continue;
+
+    const wasLocked = pack.locked;
+    if (wasLocked) await pack.configure({ locked: false });
+
+    const actors = await pack.getDocuments();
+    for (const actor of actors) {
+      await resetActorEmbedded(actor);
+    }
+
+    if (wasLocked) await pack.configure({ locked: true });
+  }
+
+  // 3. Resets items/Namegivers embedded within instantiated actors in the world
+  for (const actor of game.actors.contents) {
+    await resetActorEmbedded(actor);
+  }
+
+  // 4. Reapplies the original icons from the ED4e Icon Updater to the equipment
+  await runIconUpdater({ force: true });
+}
+
+// ============================================================================
 // FOUNDRY VTT INITIALIZATION HOOKS
 // ============================================================================
 Hooks.once("init", () => {
@@ -3002,7 +3083,9 @@ Hooks.once("init", () => {
 
 Hooks.once("ready", async () => {
   if (!game.user.isGM) return;
-  if (!game.settings.get(MODULE_ID, "autoSync")) return;
 
+  await revertCustomArtIfNeeded();
+
+  if (!game.settings.get(MODULE_ID, "autoSync")) return;
   await runIconUpdater({ force: false });
 });
