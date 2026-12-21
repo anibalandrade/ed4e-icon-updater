@@ -2794,7 +2794,7 @@ async function runIconUpdater({ force = false } = {}) {
       }
     }
 
-    // ------------------------------------------------------------------------
+// ------------------------------------------------------------------------
     // STEP 2: Update Base Compendiums via Dictionaries
     // ------------------------------------------------------------------------
     for (const data of COMPENDIUMS_DATA) {
@@ -2806,19 +2806,20 @@ async function runIconUpdater({ force = false } = {}) {
 
       await unlockPack(pack);
 
-      const items = await pack.getDocuments();
+      // Use getIndex instead of getDocuments to avoid triggering prepareDerivedData for spells that lack a caster.
+      const indexEntries = await pack.getIndex({ fields: ["name", "img"] });
       const updates = [];
       // Keys ordered from largest to smallest to avoid premature partial matches
       const sortedKeys = mappingKeys.sort((a, b) => b.length - a.length);
 
-      for (const item of items) {
-        const itemName = item.name.toLowerCase();
+      for (const entry of indexEntries) {
+        const itemName = entry.name.toLowerCase();
 
         for (const key of sortedKeys) {
           if (itemName.includes(key)) {
             const targetImg = data.mapping[key];
-            if (targetImg && item.img !== targetImg) {
-              updates.push({ _id: item.id, img: targetImg });
+            if (targetImg && entry.img !== targetImg) {
+              updates.push({ _id: entry._id, img: targetImg });
             }
             break;
           }

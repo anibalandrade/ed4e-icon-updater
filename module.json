@@ -2,7 +2,7 @@
   "id": "ed4e-icon-updater", 
   "title": "ED4e Icon Updater",
   "description": "Automatically replaces generic default icons across Earthdawn 4th Edition official compendiums, sample characters, creatures, and world actors with thematic WebP artwork.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
